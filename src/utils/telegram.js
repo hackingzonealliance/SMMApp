@@ -9,8 +9,8 @@ export function initTelegram() {
     if (tg.requestFullscreen && tg.platform !== "tdesktop" && tg.platform !== "web") {
       try { tg.requestFullscreen(); } catch { /* older clients */ }
     }
-    tg.setHeaderColor?.("#04101f");
-    tg.setBackgroundColor?.("#04101f");
+    tg.setHeaderColor?.("#f4f7fb");
+    tg.setBackgroundColor?.("#f4f7fb");
   } catch { /* web fallback */ }
   return tg.initDataUnsafe?.user || null;
 }

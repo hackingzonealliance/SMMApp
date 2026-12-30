@@ -20,13 +20,13 @@ export const platforms = [
   {
     "id": "tiktok",
     "name": "TikTok",
-    "color": "#f5f7fa",
+    "color": "#111827",
     "tagline": "Followers, views, shares"
   },
   {
     "id": "x",
     "name": "X",
-    "color": "#f5f7fa",
+    "color": "#111827",
     "tagline": "Followers, likes, reposts"
   },
   {

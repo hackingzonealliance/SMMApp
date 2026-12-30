@@ -4,11 +4,11 @@ import { api } from "../api/index.js";
 import { inr } from "../utils/format.js";
 
 const METHODS = [
-  { id: "upi", name: "UPI", sub: "GPay, PhonePe, Paytm", color: "#2fd47c", glyph: "₹", bonus: "Instant" },
+  { id: "upi", name: "UPI", sub: "GPay, PhonePe, Paytm", color: "#12a35c", glyph: "₹", bonus: "Instant" },
   { id: "card", name: "Card", sub: "Debit and credit cards", color: "#2ea6ff", glyph: "◧", bonus: "Instant" },
   { id: "usdt", name: "USDT", sub: "TRC20 and BEP20", color: "#26a17b", glyph: "₮", bonus: "+2% bonus" },
   { id: "ton", name: "TON", sub: "Toncoin via wallet", color: "#0098ea", glyph: "◆", bonus: "+2% bonus" },
-  { id: "stars", name: "Telegram Stars", sub: "Pay inside Telegram", color: "#ffb224", glyph: "★", bonus: "Instant" },
+  { id: "stars", name: "Telegram Stars", sub: "Pay inside Telegram", color: "#e79a00", glyph: "★", bonus: "Instant" },
   { id: "netbanking", name: "Net Banking", sub: "All major banks", color: "#7c5cff", glyph: "⌂", bonus: "Instant" }
 ];
 
@@ -18,7 +18,7 @@ export default function Wallet({ app }) {
   const m = METHODS.find(x => x.id === method);
   const pay = () => app.openSheet(
     <div className="success-wrap">
-      <div className="success-ring" style={{ background: "rgba(46,166,255,.14)", color: "var(--accent)" }}>
+      <div className="success-ring" style={{ background: "rgba(7,119,196,.12)", color: "var(--accent)" }}>
         <WalletIcon size={38} />
       </div>
       <h2>{inr(amount)} via {m.name}</h2>
