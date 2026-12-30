@@ -1,28 +1,43 @@
 # Boostora
 
-Modern SMM panel UI for Telegram Mini App and web. Grow Telegram,
-Instagram, YouTube, TikTok, X, Facebook, WhatsApp and Spotify from one panel.
+Modern SMM panel for Telegram Mini App and web. Grow Telegram, Instagram,
+YouTube, TikTok, X, Facebook, WhatsApp and Spotify from one panel.
 
-UI only for now. All data lives in `data.js` as structured mock data, ready
-to swap with API responses. No real orders or payments yet.
+Node.js, Vite and React 19, lucide-react icons. UI only for now: the mock
+service layer in `src/api` mirrors the future real API, and all catalogue
+data lives in `src/data`. No real orders or payments yet.
 
 ## Run locally
 
 ```bash
-python3 -m http.server 8000
+npm install
+npm run dev
 ```
 
-Open http://localhost:8000
+## Build
+
+```bash
+npm run build
+```
+
+Output goes to `dist/`. Render static site: build command
+`npm install && npm run build`, publish path `./dist`.
 
 ## Structure
 
-- `index.html` shell, Telegram WebApp script, navigation and sheet containers
-- `styles.css` design system, deep navy, pill actions, floating glass nav
-- `data.js` platforms, services, orders, transactions, tickets, FAQs
-- `app.js` rendering and interactions for every screen
+- `src/components` navigation, top bar, sheet, service card, icons
+- `src/pages` Home, Services, NewOrder, Orders, Wallet, Account, Support
+- `src/data` platforms, services catalogue, mock user/orders/tickets
+- `src/api` UI-only mock service layer, ready for real API
+- `src/utils` Telegram bridge, formatting
+- `src/hooks` keyboard handling
+- `src/styles` tokens, components, pages, navigation, polish
+- `src/assets` logo
 
 ## Screens
 
-Home, Services catalogue with search and filters, New Order with live price,
-Orders with progress and detail sheet, Wallet with payment methods and
-transactions, Account with referral and settings, Support with tickets and FAQ.
+Home with balance, platforms, live ticker and popular services. Services
+catalogue with search and filters, including detailed Telegram services.
+New Order with live price, drip-feed and refill. Orders with progress.
+Wallet with UPI, card, USDT, TON and Telegram Stars. Account with referral
+and settings. Support with tickets and FAQ.

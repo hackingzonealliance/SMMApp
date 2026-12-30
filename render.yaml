@@ -2,8 +2,8 @@ services:
   - type: web
     name: boostora
     env: static
-    buildCommand: ""
-    staticPublishPath: .
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
     routes:
       - type: rewrite
         source: /*
