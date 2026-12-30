@@ -21,7 +21,7 @@ export default function Account({ app }) {
     <div className="legal">
       <h2>{title}</h2>
       {sections.map(([h, p]) => <div key={h}><h3>{h}</h3><p>{p}</p></div>)}
-      <button className="btn btn-accent btn-block" style={{ marginTop: 22 }} onClick={app.closeSheet}>Got it</button>
+      <button className="btn btn-accent btn-block" style={{ marginTop: 20 }} onClick={app.closeSheet}>Got it</button>
     </div>);
   return (
     <>
@@ -39,7 +39,7 @@ export default function Account({ app }) {
           <span>Progress to Platinum</span><span style={{ color: "var(--amber)" }}>{app.user.levelProgress}%</span>
         </div>
         <div className="level-bar"><i style={{ width: app.user.levelProgress + "%" }} /></div>
-        <p style={{ color: "var(--muted)", fontSize: 12.5, marginTop: 9 }}>
+        <p style={{ color: "var(--muted)", fontSize: 12.5, marginTop: 8 }}>
           Platinum unlocks 5% off every order and priority start.</p>
         <div className="stats" style={{ marginTop: 14, gridTemplateColumns: "repeat(3,1fr)" }}>
           <div className="stat"><b>{inr(app.balance)}</b><span>Balance</span></div>
@@ -112,7 +112,7 @@ export default function Account({ app }) {
           <span className="micon"><ShieldCheck size={18} /></span><span>Privacy policy</span>
           <span className="chev"><ChevronRight size={17} /></span></button>
       </div>
-      <p style={{ textAlign: "center", color: "var(--faint)", fontSize: 12, marginTop: 22 }}>
+      <p style={{ textAlign: "center", color: "var(--faint)", fontSize: 12, marginTop: 20 }}>
         Boostora · Grow every channel</p>
     </>
   );

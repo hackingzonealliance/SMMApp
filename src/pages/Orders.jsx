@@ -17,7 +17,7 @@ export default function Orders({ app }) {
         </div>
         <h2 style={{ marginTop: 12 }}>{s?.name}</h2>
         <p className="sub" style={{ wordBreak: "break-all" }}>{o.link}</p>
-        <div className={`progress ${o.status === "completed" ? "done" : ""}`} style={{ marginTop: 18 }}>
+        <div className={`progress ${o.status === "completed" ? "done" : ""}`} style={{ marginTop: 16 }}>
           <i style={{ width: pct + "%" }} />
         </div>
         <div style={{ marginTop: 14 }}>

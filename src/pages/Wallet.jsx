@@ -65,11 +65,11 @@ export default function Wallet({ app }) {
           <button key={x.id} className={`pay-card ${method === x.id ? "on" : ""}`} onClick={() => setMethod(x.id)}>
             <span className="pay-icon" style={{ background: x.color + "22", color: x.color }}>{x.glyph}</span>
             <h4>{x.name}</h4><p>{x.sub}</p>
-            <span className="tag" style={{ marginTop: 9, display: "inline-block" }}>{x.bonus}</span>
+            <span className="tag" style={{ marginTop: 8, display: "inline-block" }}>{x.bonus}</span>
           </button>
         ))}
       </div>
-      <button className="btn btn-accent btn-block" style={{ marginTop: 18 }} onClick={pay}>Add {inr(amount)}</button>
+      <button className="btn btn-accent btn-block" style={{ marginTop: 16 }} onClick={pay}>Add {inr(amount)}</button>
       <div className="section-title"><h2>Transactions</h2></div>
       <div className="card" style={{ paddingTop: 6, paddingBottom: 6 }}>
         {app.transactions.map(t => (
