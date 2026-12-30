@@ -10,7 +10,8 @@ function applySafeAreas() {
   let bottom = Math.max(safe.bottom || 0, content.bottom || 0);
   // Fullscreen: Telegram Close/menu row floats over the app. Older clients
   // report zero insets, so reserve status bar + Close row height.
-  if (mobile && tg.isFullscreen && top < 50) top = 96;
+  if (mobile && tg.isFullscreen && top < 50) top = 84;
+  else if (mobile && tg.isFullscreen) top = Math.max(top - 10, 76);
   if (mobile && tg.isFullscreen && bottom < 8) bottom = 16;
   const root = document.documentElement.style;
   root.setProperty("--tg-safe-top", `${top}px`);
